@@ -7,3 +7,5 @@ def test_eval_case_contract():
     validate_eval_case({"input": "2+2", "expected": "4"})
     with pytest.raises(ValueError):
         validate_eval_case({"input": ""})
+    with pytest.raises(ValueError):
+        validate_eval_case({"expected": "4"})
